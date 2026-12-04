@@ -1,2 +1,37 @@
-# Network---Lab
-My personal networking and homelab laboratory
+# 🖥️ Network Lab
+
+> Personal Networking & Homelab Laboratory
+
+## 👨‍💻 About
+
+Welcome to my personal network laboratory.
+
+I am learning and experimenting with:
+
+- Network Engineering
+- Linux Administration
+- Cybersecurity Fundamentals
+- VLAN Configuration
+- Firewall Management
+- Homelab Infrastructure
+
+## 🛠️ Laboratory
+
+| Technology | Purpose |
+|---|---|
+| Linux | Operating Systems |
+| VLAN | Network Segmentation |
+| Firewall | Network Security |
+| TCP/IP | Networking |
+| Python | Programming |
+
+## 🎯 Goals
+
+- Build a home network laboratory
+- Learn network administration
+- Explore cybersecurity
+- Document my experiments
+
+---
+
+**Status:** Learning & Building

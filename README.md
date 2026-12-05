@@ -45,3 +45,10 @@ I am learning and experimenting with:
 - Sonuç: Başarılı
 
 Tarih: 05.12.2026
+## Linux Ağ Arayüzü
+
+- Arayüz: eth0
+- Durum: UP (Aktif)
+- Bağlantı türü: WSL sanal ağ
+- Alt ağ öneki: /20
+- MTU: 1500

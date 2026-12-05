@@ -20,7 +20,6 @@ My personal home network laboratory.
 - Firewall management
 - Network administration
 ## İlk Ağ Testleri
-
 - Bilgisayar IP: Gizlendi
 - Alt ağ maskesi: Gizlendi
 - Varsayılan ağ geçidi: Gizlendi
@@ -35,3 +34,9 @@ My personal home network laboratory.
 
 Tarih: 05.12.2026
 **Status:** In Progress
+## Bağlantı Bilgisi
+
+- Bağlantı türü: Wi-Fi
+- Adaptör: Laptopun dahili Wi-Fi kartı
+- Bağlantı durumu: Aktif
+- 

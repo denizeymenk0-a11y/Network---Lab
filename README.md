@@ -72,3 +72,10 @@ Tarih: 05.12.2026
 - Linux Kernel: 6.18.58.1
 - Sanallaştırma: WSL2
 - Mimari: x86_64 (64 bit)
+## Disk Kullanımı
+
+- Komut: df -h
+- Ubuntu dosya sistemi: 1007 GB
+- Kullanılan alan: 1.6 GB
+- Boş alan: 955 GB
+- Sonuç: Kontrol başarılı

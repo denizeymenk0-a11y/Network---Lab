@@ -35,3 +35,13 @@ I am learning and experimenting with:
 ---
 
 **Status:** Learning & Building
+## İlk Linux Ağ Testi
+
+- İşletim sistemi: Ubuntu (WSL)
+- Test: ping google.com
+- Gönderilen paket: 4
+- Alınan paket: 4
+- Paket kaybı: %0
+- Sonuç: Başarılı
+
+Tarih: 05.12.2026

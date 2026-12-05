@@ -66,3 +66,9 @@ Tarih: 05.12.2026
 - Ağ arayüzü: eth0
 - Ağ bloğu: Gizlendi
 - Sonuç: Başarılı
+## Sistem Bilgileri
+
+- Komut: uname -a
+- Linux Kernel: 6.18.58.1
+- Sanallaştırma: WSL2
+- Mimari: x86_64 (64 bit)

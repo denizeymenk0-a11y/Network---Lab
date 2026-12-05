@@ -59,3 +59,10 @@ Tarih: 05.12.2026
 - Alan adı: google.com
 - Çözümlenen IP: 216.239.38.120
 - Sonuç: Başarılı
+## Ağ Yönlendirme Tablosu
+
+- Komut: ip route
+- Varsayılan ağ geçidi: Gizlendi
+- Ağ arayüzü: eth0
+- Ağ bloğu: Gizlendi
+- Sonuç: Başarılı

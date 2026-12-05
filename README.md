@@ -52,3 +52,10 @@ Tarih: 05.12.2026
 - Bağlantı türü: WSL sanal ağ
 - Alt ağ öneki: /20
 - MTU: 1500
+## DNS Testi
+
+- Komut: nslookup google.com
+- DNS sunucusu: 10.255.255.254
+- Alan adı: google.com
+- Çözümlenen IP: 216.239.38.120
+- Sonuç: Başarılı
